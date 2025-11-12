@@ -1,0 +1,12 @@
+- [x] Update backend/package.json with GitHub dependencies (add bcrypt, joi; remove bcryptjs)
+- [x] Update backend/server.js to GitHub structure with school routes
+- [x] Modify backend/models/User.js to include school fields and use bcrypt
+- [x] Add backend/Controllers/AuthController.js from GitHub
+- [x] Add backend/Middlewares/Auth.js (ensureAuthenticated)
+- [x] Add backend/Middlewares/AuthValidation.js
+- [x] Update backend/routes/auth.js with adapted logic
+- [x] Update backend/routes/admin.js to use new middleware
+- [ ] Update backend/routes/teacher.js to use new middleware
+- [ ] Update backend/routes/student.js to use new middleware
+- [ ] Install dependencies (npm install)
+- [ ] Test auth endpoints
